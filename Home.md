@@ -1,5 +1,3 @@
-# Swarmlib Wiki
-
 Welcome to the swarmlib wiki!
 
 Swarmlib implements several swarm optimization algorithms and visualizes their (intermediate) solutions.

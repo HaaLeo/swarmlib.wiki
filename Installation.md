@@ -1,5 +1,3 @@
-# Installation
-
 You can install the package with `pip` from [pypi](https://pypi.org/project/swarmlib).
 Installing the library in a virtual environment is recommended:
 

@@ -1,5 +1,3 @@
-# Usage
-
 Installing swarmlib enables you to execute the `swarm` command which gives you access to all of swarmlib's algorithms. 
 
 ```
