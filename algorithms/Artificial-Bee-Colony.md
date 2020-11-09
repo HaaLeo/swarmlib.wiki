@@ -1,5 +1,3 @@
-# Artificial Bee Colony
-
 The Artificial Bee Colony (ABC) algorithm was initially proposed 2005 by Dervis Karaboga in his paper [An Idea Based on Honey Bee Swarm For Numerical Optimization](https://pdfs.semanticscholar.org/015d/f4d97ed1f541752842c49d12e429a785460b.pdf).
 In his paper Karaboga did not specify _how exactly_ new solutions shall be discovered. 
 

@@ -2,12 +2,12 @@
 * [[Installation|Installation]]
 * [[Usage|Usage]]
 * Algorithms
-    * [[Firefly Algorithm|firefly-algorithm]]
-    * [[Cuckoo Search|cuckoo-search]]
-    * [[Particle Swarm Optimization|particle-swarm-optimization]]
-    * [[Ant Colony Optimization|ant-colony-optimization]]
-    * [[Artificial Bee Colony|artificial-bee-colony]]
-    * [[Grey Wolf Optimization|grey-wolf-optimization]]
+    * [[Firefly Algorithm|Firefly-Algorithm]]
+    * [[Cuckoo Search|Cuckoo-Search]]
+    * [[Particle Swarm Optimization|Particle-Swarm-Optimization]]
+    * [[Ant Colony Optimization|Ant-Colony-Optimization]]
+    * [[Artificial Bee Colony|Artificial-Bee-Colony]]
+    * [[Grey Wolf Optimization|Grey-Wolf-Optimization]]
 * [Contributing](https://github.com/HaaLeo/swarmlib/blob/master/CONTRIBUTING.md)
 * [License](https://github.com/HaaLeo/swarmlib/blob/master/LICENSE.txt)
 * [Changelog](https://github.com/HaaLeo/swarmlib/blob/master/CHANGELOG.md#changelog)
