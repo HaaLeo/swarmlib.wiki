@@ -1,1 +1,1 @@
-Created with :heart: by [HaaLeo](https://github.com/HaaLeo). [![Sponsor](https://img.shields.io/badge/💸-Sponsor-blue.svg?&style=flat-square)](https://github.com/sponsors/HaaLeo)
+Created with :heart: by [HaaLeo](https://github.com/HaaLeo) and [contributors](https://github.com/HaaLeo/swarmlib/graphs/contributors).
