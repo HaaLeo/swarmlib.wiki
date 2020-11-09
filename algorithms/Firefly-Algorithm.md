@@ -30,4 +30,4 @@ problem.replay()
 
 ## Example
 
-![firefly algorithm](../assets/fireflies.gif)
+![firefly algorithm](https://raw.githubusercontent.com/wiki/HaaLeo/swarmlib/assets/fireflies.gif)

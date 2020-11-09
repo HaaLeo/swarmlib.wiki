@@ -34,4 +34,4 @@ problem.replay()
 
 ## Example
 
-![ABC-Sample](../assets/bees.gif)
+![ABC-Sample](https://raw.githubusercontent.com/wiki/HaaLeo/swarmlib/assets/bees.gif)

@@ -1,5 +1,3 @@
-# Ant Colony Optimization
-
 This repository includes an _ant colony optimization_ algorithm for the traveling salesman problem (TSP) like Marco Dorigo, Mauro Birattari, and Thomas Stuetzle introduced in the [IEEE Computational Intelligence Magazine](https://ieeexplore.ieee.org/document/4129846) in November 2006 (DOI: 10.1109/MCI.2006.329691).  
 The implementation was part of the course [Natural computing for learning and optimisation](https://is.cuni.cz/studium/eng/predmety/index.php?do=predmet&kod=NPFL107) at Charles University Prague in winter 2018/2019.
 
@@ -32,4 +30,4 @@ problem.replay()
 
 ## Example
 
-![ACO Sample](../assets/ants.gif)
+![ACO Sample](https://raw.githubusercontent.com/wiki/HaaLeo/swarmlib/assets/ants.gif)

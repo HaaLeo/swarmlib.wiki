@@ -34,4 +34,4 @@ problem.replay()
 
 ## Example
 
-![GWO Sample](../assets/gwo.gif)
+![GWO Sample](https://raw.githubusercontent.com/wiki/HaaLeo/swarmlib/assets/gwo.gif)

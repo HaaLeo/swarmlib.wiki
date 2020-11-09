@@ -30,4 +30,4 @@ problem.replay()
 
 ## Example
 
-![particle swarm optimization](../assets/particles.gif)
+![particle swarm optimization](https://raw.githubusercontent.com/wiki/HaaLeo/swarmlib/assets/particles.gif)
