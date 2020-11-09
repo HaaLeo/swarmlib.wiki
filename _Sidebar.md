@@ -1,4 +1,5 @@
  [![Pypi](https://img.shields.io/pypi/v/swarmlib.svg?style=flat-square)](https://pypi.python.org/pypi/swarmlib)
+* [[Home|Home]]
 * [[Installation|Installation]]
 * [[Usage|Usage]]
 * Algorithms
