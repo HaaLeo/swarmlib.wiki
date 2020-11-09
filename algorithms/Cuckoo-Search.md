@@ -30,4 +30,4 @@ problem.replay()
 
 # Example
 
-![cukoo search](../assets/cuckoos.gif)
+![cukoo search](https://raw.githubusercontent.com/wiki/HaaLeo/swarmlib/assets/cuckoos.gif)
