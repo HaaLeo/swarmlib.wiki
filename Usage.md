@@ -42,7 +42,7 @@ Commands:
 There is a light mode as well as a dark mode available.
 Dark mode is enable by the `--dark` flag.
 
-| Ligth Mode | Dark Mode |
+| Light Mode | Dark Mode |
 | - | - | 
 | ![Light Mode](./assets/light_mode.png) | ![Dark Mode](./assets/dark_mode.png) | 
 
