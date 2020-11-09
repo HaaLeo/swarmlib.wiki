@@ -34,4 +34,4 @@ problem.replay()
 
 ## Example
 
-![ABC Sample](../assets/bees.gif)
+![ABC-Sample](../assets/bees.gif)
