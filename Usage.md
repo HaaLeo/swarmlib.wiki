@@ -47,4 +47,4 @@ Dark mode is enable by the `--dark` flag.
 | ![Light Mode](./assets/light_mode.png) | ![Dark Mode](./assets/dark_mode.png) | 
 
 Run `swarm {myAlgorithm} --help` to show all available options for a specific algorithm.
-For example `swarm particles --help` will print all available options for the [particle swarm optimizer](./algorithms/pso.md):
+For example `swarm particles --help` will print all available options for the [[particle swarm optimization|Particle-Swarm-Optimization]]:

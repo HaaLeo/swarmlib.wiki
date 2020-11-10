@@ -9,6 +9,6 @@
     * [[Ant Colony Optimization|Ant-Colony-Optimization]]
     * [[Artificial Bee Colony|Artificial-Bee-Colony]]
     * [[Grey Wolf Optimization|Grey-Wolf-Optimization]]
-* [Contributing](https://github.com/HaaLeo/swarmlib/blob/master/CONTRIBUTING.md)
+* [Contributing](https://github.com/HaaLeo/swarmlib/blob/master/CONTRIBUTING.md#how-to-contribute)
 * [License](https://github.com/HaaLeo/swarmlib/blob/master/LICENSE.txt)
 * [Changelog](https://github.com/HaaLeo/swarmlib/blob/master/CHANGELOG.md#changelog)
