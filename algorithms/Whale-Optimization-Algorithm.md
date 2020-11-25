@@ -1,4 +1,4 @@
-This repository also implements the _whale optimization algorithm_ that was introduced by Yuhui Shi and Russell C. Eberhart in their paper [The Whale Optimization Algorithm](https://www.sciencedirect.com/science/article/abs/pii/S0965997816300163) in 2016 (DOI: 10.1016/j.advengsoft.2016.01.008). 
+This library includes the _whale optimization algorithm_ which Seyedali Mirjalilia and Andrew Lewis introduced in their paper [The Whale Optimization Algorithm](https://www.sciencedirect.com/science/article/abs/pii/S0965997816300163) in 2016 (DOI: 10.1016/j.advengsoft.2016.01.008). 
 
 ## Features
 
